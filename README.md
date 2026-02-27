@@ -1,5 +1,9 @@
-<h1 align="center">Hello there !👋, I am Anushree Jha</h1>
-<h3 align="left">I am an aspiring Data Scientist from India, currently in the final year of my Masters at NIT Trichy. Passionate about data-driven problem-solving, I am particularly interested in analytics, product analytics, and artificial intelligence.Beyond academics, I am actively upskilling in AI, LLMs, and Deep Learningexploring cutting-edge advancements and honing my expertise in Machine Learning, NLP and Generative AI. With a strong analytical mindset and a deep curiosity for how data shapes decision making,I strive to leverage my skills to drive impactful, real-world solutions.</h3>
+<h1 align="center">Hello there , I am Anushree Jha</h1>
+<h3 align="left">I am an aspiring AI Engineer and a masters graduate in CS from NIT Trichy, driven by a strong passion for data-driven problem-solving and intelligent systems. My interests lie at the intersection of Artificial Intelligence, Analytics, and Product Analytics, where I aim to translate complex data into actionable insights and scalable solutions.
+
+In my final semester, I worked as a Data Science Intern at Delhivery, where I focused on advanced analytics and predictive modeling. Prior to that, I interned as a Data Analyst at Acko, where I headed the ADSC line of business , leading analytical initiatives and driving data-backed decision-making. These two internships provided me with practical exposure to real-world business challenges and helped me gain clarity about my career direction.
+
+Through these experiences, I realized that I am deeply inclined toward the AI and Machine Learning domain. This clarity has motivated me to actively upskill in AI, Large Language Models (LLMs), Deep Learning, Natural Language Processing (NLP), and Generative AI. With a strong analytical mindset and a deep curiosity about how data shapes strategic decisions, I strive to build impactful AI-driven solutions that create measurable value.</h3>
 <img align="right" width="400" src="https://media.tenor.com/IF2JdxzmyN4AAAAi/coding-girl.gif">
 
 - 🌱 I am currently learning about **Generative AI and how it can transform the analytics space**
